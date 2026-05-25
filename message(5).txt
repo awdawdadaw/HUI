@@ -1,0 +1,820 @@
+[18:18:47] [ServerMain/WARN]: resource-pack-id missing, using default of 5d4e1777-1e9f-3b41-aaee-e52124615e4c
+[18:18:47] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[18:18:48] [ServerMain/INFO]: Loaded 1470 recipes
+[18:18:48] [Server thread/INFO]: Starting minecraft server version 1.21.11 Unobfuscated
+[18:18:48] [Server thread/INFO]: Loading properties
+[18:18:48] [Server thread/INFO]: This server is running CraftBukkit version 4598-Spigot-56165ca-d74c5d8 (MC: 1.21.11 Unobfuscated) (Implementing API version 1.21.11-R0.2-SNAPSHOT)
+[18:18:49] [Server thread/INFO]: *** This version of Spigot contains changes to some enums. If you notice that plugins no longer work after updating, please report this to the developers of those plugins first. ***
+[18:18:49] [Server thread/INFO]: *** If you cannot update those plugins, you can try setting `settings.compatibility.enum-compatibility-mode` to `true` in `bukkit.yml`. ***
+[18:18:49] [Server thread/INFO]: Debug logging is disabled
+[18:18:49] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:18:49] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:18:49] [Server thread/INFO]: Default game type: SURVIVAL
+[18:18:49] [Server thread/INFO]: Generating keypair
+[18:18:49] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:32676
+[18:18:49] [Server thread/ERROR]: Could not load 'plugins/Vault.jar'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:178)
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:158)
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:122)
+	at org.bukkit.craftbukkit.v1_21_R7.CraftServer.loadPlugins(CraftServer.java:466)
+	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:334)
+	at net.minecraft.server.MinecraftServer.A(MinecraftServer.java:1064)
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:339)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.util.zip.ZipException: zip END header not found
+	at java.base/java.util.zip.ZipFile$Source.findEND(ZipFile.java:1693)
+	at java.base/java.util.zip.ZipFile$Source.initCEN(ZipFile.java:1701)
+	at java.base/java.util.zip.ZipFile$Source.<init>(ZipFile.java:1542)
+	at java.base/java.util.zip.ZipFile$Source.get(ZipFile.java:1506)
+	at java.base/java.util.zip.ZipFile$CleanableResource.<init>(ZipFile.java:704)
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:204)
+	at java.base/java.util.zip.ZipFile.<init>(ZipFile.java:150)
+	at java.base/java.util.jar.JarFile.<init>(JarFile.java:333)
+	at java.base/java.util.jar.JarFile.<init>(JarFile.java:306)
+	at java.base/java.util.jar.JarFile.<init>(JarFile.java:276)
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:166)
+	... 7 more
+[18:18:49] [Server thread/ERROR]: Could not load 'plugins/DeathBan-1.3.1 (4).jar'
+org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/kyori/adventure/text/minimessage/MiniMessage
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:149)
+	at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:406)
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:313)
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:122)
+	at org.bukkit.craftbukkit.v1_21_R7.CraftServer.loadPlugins(CraftServer.java:466)
+	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:334)
+	at net.minecraft.server.MinecraftServer.A(MinecraftServer.java:1064)
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:339)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.NoClassDefFoundError: net/kyori/adventure/text/minimessage/MiniMessage
+	at com.jqshuv.deathban.DeathBan.<clinit>(DeathBan.java:18)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:547)
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:68)
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:145)
+	... 8 more
+Caused by: java.lang.ClassNotFoundException: net.kyori.adventure.text.minimessage.MiniMessage
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:160)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:112)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+	... 13 more
+[18:18:49] [Server thread/INFO]: [ClearLag] Loading 1 libraries... please wait
+[18:18:50] [Server thread/INFO]: [ClearLag] Loaded library /home/container/libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+[18:18:50] [Server thread/INFO]: [LuckPerms] Loading LuckPerms v5.5.17
+[18:18:50] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[18:18:50] [Server thread/INFO]: [InstantRestock] Loading InstantRestock v2.6.2
+[18:18:50] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v7.4.3+7515-78babeb
+[18:18:50] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@7f8fc2dc]
+[18:18:50] [Server thread/INFO]: [Chunky] Loading Chunky v1.4.40
+[18:18:50] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
+[18:18:50] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.12.2
+[18:18:50] [Server thread/INFO]: [GrimAC] Loading GrimAC v2.3.74-65815fc
+[18:18:50] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
+[18:18:52] [Server thread/INFO]: [Vanish] Loading Vanish v0.1
+[18:18:52] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.7.0-FORK-b53
+[18:18:52] [Server thread/INFO]: [packetevents] Loading packetevents v2.12.1
+[18:18:53] [Server thread/INFO]: [spark] Loading spark v1.10.119
+[18:18:53] [Server thread/INFO]: [InvSee++] Loading InvSeePlusPlus v0.31.13-SNAPSHOT
+[18:18:53] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v7.0.16+2355-f7fded2
+[18:18:53] [Server thread/INFO]: [voicechat] Loading voicechat v2.6.17
+[18:18:53] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v15.12.0
+[18:18:53] [Server thread/INFO]: [CombatLog] Loading CombatLog v1.0
+[18:18:53] [Server thread/INFO]: [ClearLag] Loading ClearLag v1.7.7.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading FlectonePulse v1.9.3
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Enabling...
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.inject:guice:7.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library jakarta.inject:jakarta.inject-api:2.0.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library aopalliance:aopalliance:1.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.guava:guava:31.0.1-jre
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.guava:failureaccess:1.0.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.code.findbugs:jsr305:3.0.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.checkerframework:checker-qual:3.12.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.j2objc:j2objc-annotations:1.3
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.errorprone:error_prone_annotations:2.18.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.ow2.asm:asm:9.5
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.code.gson:gson:2.13.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.errorprone:error_prone_annotations:2.41.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library tools.jackson.dataformat:jackson-dataformat-yaml:3.1.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library tools.jackson.core:jackson-core:3.1.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library tools.jackson.core:jackson-databind:3.1.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.fasterxml.jackson.core:jackson-annotations:2.21
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.snakeyaml:snakeyaml-engine:3.0.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library it.unimi.dsi:fastutil:8.5.18
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.zaxxer:HikariCP:7.0.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jdbi:jdbi3-core:3.52.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.slf4j:slf4j-api:2.0.17
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library io.leangen.geantyref:geantyref:2.0.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jdbi:jdbi3-sqlobject:3.52.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jdbi:jdbi3-core:3.52.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.slf4j:slf4j-api:2.0.17
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library io.leangen.geantyref:geantyref:2.0.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.apache.commons:commons-text:1.15.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.apache.commons:commons-lang3:3.20.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-nbt:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-minimessage:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-ansi:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:ansi:1.1.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-plain:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-legacy:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-json-legacy-impl:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-json:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:option:1.1.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jspecify:jspecify:1.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-commons:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-nbt:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-gson:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-json:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-api:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-key:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-api:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:examination-string:1.3.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:option:1.1.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jspecify:jspecify:1.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.code.gson:gson:2.8.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.google.auto.service:auto-service-annotations:1.1.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library net.kyori:adventure-text-serializer-commons:4.26.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.jetbrains:annotations:26.0.2-1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.github.retrooper:packetevents-spigot:2.12.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.github.retrooper:packetevents-api:2.12.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.github.retrooper:packetevents-netty-common:2.12.1
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library com.github.Anon8281:UniversalScheduler:0.1.7
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-core:2.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-services:2.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library io.leangen.geantyref:geantyref:1.3.15
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.checkerframework:checker-qual:3.43.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.apiguardian:apiguardian-api:1.1.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-paper:2.0.0-beta.15
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-bukkit:2.0.0-beta.15
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-core:2.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-services:2.0.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library io.leangen.geantyref:geantyref:1.3.15
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.checkerframework:checker-qual:3.43.0
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.apiguardian:apiguardian-api:1.1.2
+[18:18:53] [Server thread/INFO]: [FlectonePulse] Loading library org.incendo:cloud-brigadier:2.0.0-beta.15
+[18:18:56] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.17
+[18:18:56] [Server thread/WARN]: [LuckPerms] Loaded class net.kyori.adventure.text.Component from packetevents v2.12.1 which is not a depend or softdepend of this plugin.
+[18:18:56] [Server thread/INFO]: [0;36;1m       [0;36;22m __    [m
+[18:18:56] [Server thread/INFO]: [0;36;1m  |    [0;36;22m|__)   [0;32;22mLuckPerms[m [0;36;1mv5.5.17[m
+[18:18:56] [Server thread/INFO]: [0;36;1m  |___ [0;36;22m|      [0;30;1mRunning on Bukkit - CraftBukkit[m
+[18:18:56] [Server thread/INFO]: [m
+[18:18:56] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[18:18:56] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[18:18:56] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[18:18:56] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 767ms)
+[18:18:56] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.4.3+7515-78babeb
+[18:18:56] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[18:18:57] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[18:18:57] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.reobf.v1_21_11.PaperweightAdapter as the Bukkit adapter
+[18:18:57] [Server thread/INFO]: [WorldEdit] ====================================================
+[18:18:57] [Server thread/INFO]: [WorldEdit]  WorldEdit works better if you use Paper 
+[18:18:57] [Server thread/INFO]: [WorldEdit]  as your server software. 
+[18:18:57] [Server thread/INFO]: [WorldEdit]   
+[18:18:57] [Server thread/INFO]: [WorldEdit]  Paper offers significant performance improvements,
+[18:18:57] [Server thread/INFO]: [WorldEdit]  bug fixes, security enhancements and optional
+[18:18:57] [Server thread/INFO]: [WorldEdit]  features for server owners to enhance their server.
+[18:18:57] [Server thread/INFO]: [WorldEdit]   
+[18:18:57] [Server thread/INFO]: [WorldEdit]  Paper includes Timings v2, which is significantly
+[18:18:57] [Server thread/INFO]: [WorldEdit]  better at diagnosing lag problems over v1.
+[18:18:57] [Server thread/INFO]: [WorldEdit]   
+[18:18:57] [Server thread/INFO]: [WorldEdit]  All of your plugins should still work, and the
+[18:18:57] [Server thread/INFO]: [WorldEdit]  Paper community will gladly help you fix any issues.
+[18:18:57] [Server thread/INFO]: [WorldEdit]   
+[18:18:57] [Server thread/INFO]: [WorldEdit]  Join the Paper Community @ https://papermc.io
+[18:18:57] [Server thread/INFO]: [WorldEdit] ====================================================
+[18:18:57] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.0
+[18:18:57] [Server thread/WARN]: [SkinsRestorer] Loaded class net.kyori.adventure.text.Component from packetevents v2.12.1 which is not a depend or softdepend of this plugin.
+[18:18:57] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1mRunning on Minecraft [33;1m1.21.11[32;1m.[0;39m[m
+[18:18:57] [Server thread/WARN]: [SkinsRestorer] Loaded class org.apiguardian.api.API from FlectonePulse v1.9.3 which is not a depend or softdepend of this plugin.
+[18:18:58] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: skinsrestorer [15.12.0]
+[18:18:58] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39mPlaceholderAPI expansion registered![0;39m[m
+[18:18:58] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[18:18:58] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[18:18:58] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[18:18:58] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[18:18:58] [Server thread/INFO]: Preparing level "world"
+[18:18:58] [Server thread/INFO]: -------- World Settings For [world] --------
+[18:18:58] [Server thread/INFO]: Mob Spawn Range: 6
+[18:18:58] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[18:18:58] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[18:18:58] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[18:18:58] [Server thread/INFO]: Max TNT Explosions: 100
+[18:18:58] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[18:18:58] [Server thread/INFO]: Experience Merge Radius: 3.0
+[18:18:58] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Cane Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Melon Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Potato Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Vine Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: View Distance: 10
+[18:18:58] [Server thread/INFO]: Simulation Distance: 10
+[18:18:58] [Server thread/INFO]: Item Despawn Rate: 6000
+[18:18:58] [Server thread/INFO]: Item Merge Radius: 2.5
+[18:18:58] [Server thread/INFO]: Entity Activation Range: An 16 / Mo 24 / Ra 48 / Mi 8 / Tiv false / Isa false
+[18:18:58] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[18:18:58] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[18:18:58] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[18:18:58] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[18:18:58] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[18:18:58] [Server thread/INFO]: Mob Spawn Range: 6
+[18:18:58] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[18:18:58] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[18:18:58] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[18:18:58] [Server thread/INFO]: Max TNT Explosions: 100
+[18:18:58] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[18:18:58] [Server thread/INFO]: Experience Merge Radius: 3.0
+[18:18:58] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Cane Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Melon Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Potato Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Vine Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: View Distance: 10
+[18:18:58] [Server thread/INFO]: Simulation Distance: 10
+[18:18:58] [Server thread/INFO]: Item Despawn Rate: 6000
+[18:18:58] [Server thread/INFO]: Item Merge Radius: 2.5
+[18:18:58] [Server thread/INFO]: Entity Activation Range: An 16 / Mo 24 / Ra 48 / Mi 8 / Tiv false / Isa false
+[18:18:58] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[18:18:58] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[18:18:58] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[18:18:58] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[18:18:58] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[18:18:58] [Server thread/INFO]: Mob Spawn Range: 6
+[18:18:58] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[18:18:58] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[18:18:58] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[18:18:58] [Server thread/INFO]: Max TNT Explosions: 100
+[18:18:58] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[18:18:58] [Server thread/INFO]: Experience Merge Radius: 3.0
+[18:18:58] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Cane Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Melon Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Potato Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Vine Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[18:18:58] [Server thread/INFO]: View Distance: 10
+[18:18:58] [Server thread/INFO]: Simulation Distance: 10
+[18:18:58] [Server thread/INFO]: Item Despawn Rate: 6000
+[18:18:58] [Server thread/INFO]: Item Merge Radius: 2.5
+[18:18:58] [Server thread/INFO]: Entity Activation Range: An 16 / Mo 24 / Ra 48 / Mi 8 / Tiv false / Isa false
+[18:18:58] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[18:18:58] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[18:18:58] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[18:18:58] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[18:18:58] [Server thread/INFO]: Loading 0 persistent chunks...
+[18:18:58] [Server thread/INFO]: Preparing spawn area: 100%
+[18:18:58] [Server thread/INFO]: Time elapsed: 1 ms
+[18:18:58] [Server thread/INFO]: [InstantRestock] Enabling InstantRestock v2.6.2
+[18:18:58] [Server thread/INFO]: [[0;32;1mInstantRestock[m] [0;32;1mEnabled InstantRestock![m
+[18:18:58] [Server thread/INFO]: [Chunky] Enabling Chunky v1.4.40
+[18:18:59] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[18:18:59] [Server thread/ERROR]: You are running an unsupported server version!
+[18:18:59] [Server thread/INFO]: Attempting to convert old kits in config.yml to new kits.yml
+[18:18:59] [Server thread/INFO]: No kits found to migrate.
+[18:18:59] [Server thread/INFO]: Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[18:18:59] [Server thread/INFO]: No provider found for SerializationProvider, but it is nullable
+[18:18:59] [Server thread/INFO]: Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[18:18:59] [Server thread/INFO]: Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[18:18:59] [Server thread/INFO]: Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[18:18:59] [Server thread/INFO]: Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[18:18:59] [Server thread/INFO]: Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[18:18:59] [Server thread/INFO]: No provider found for TickCountProvider, but it is nullable
+[18:18:59] [Server thread/INFO]: No provider found for ContainerProvider, but it is nullable
+[18:18:59] [Server thread/INFO]: Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[18:18:59] [Server thread/INFO]: Selected Reflection Server State Provider as the provider for ServerStateProvider
+[18:18:59] [Server thread/WARN]: java.lang.NoSuchMethodException: no such method: net.minecraft.server.MinecraftServer.x()boolean/invokeVirtual
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MemberName.makeAccessException(MemberName.java:910)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MemberName$Factory.resolveOrFail(MemberName.java:989)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MethodHandles$Lookup.resolveOrFail(MethodHandles.java:3591)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MethodHandles$Lookup.findVirtual(MethodHandles.java:2610)
+[18:18:59] [Server thread/WARN]: 	at net.ess3.nms.refl.providers.ReflServerStateProvider.<init>(ReflServerStateProvider.java:36)
+[18:18:59] [Server thread/WARN]: 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+[18:18:59] [Server thread/WARN]: 	at com.earth2me.essentials.ProviderFactory.getProviderInstance(ProviderFactory.java:106)
+[18:18:59] [Server thread/WARN]: 	at com.earth2me.essentials.ProviderFactory.finalizeRegistration(ProviderFactory.java:78)
+[18:18:59] [Server thread/WARN]: 	at com.earth2me.essentials.Essentials.onEnable(Essentials.java:387)
+[18:18:59] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:267)
+[18:18:59] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:342)
+[18:18:59] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:492)
+[18:18:59] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_21_R7.CraftServer.enablePlugin(CraftServer.java:577)
+[18:18:59] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_21_R7.CraftServer.enablePlugins(CraftServer.java:491)
+[18:18:59] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:680)
+[18:18:59] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:468)
+[18:18:59] [Server thread/WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.e(DedicatedServer.java:365)
+[18:18:59] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.A(MinecraftServer.java:1064)
+[18:18:59] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:339)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1474)
+[18:18:59] [Server thread/WARN]: Caused by: java.lang.NoSuchMethodError: 'boolean net.minecraft.server.MinecraftServer.x()'
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MethodHandleNatives.resolve(Native Method)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MemberName$Factory.resolve(MemberName.java:957)
+[18:18:59] [Server thread/WARN]: 	at java.base/java.lang.invoke.MemberName$Factory.resolveOrFail(MemberName.java:986)
+[18:18:59] [Server thread/WARN]: 	... 20 more
+[18:18:59] [Server thread/INFO]: Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[18:18:59] [Server thread/INFO]: Selected Reflection Known Commands Provider as the provider for KnownCommandsProvider
+[18:18:59] [Server thread/INFO]: Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[18:18:59] [Server thread/INFO]: Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[18:18:59] [Server thread/INFO]: Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[18:18:59] [Server thread/INFO]: Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[18:18:59] [Server thread/INFO]: Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[18:18:59] [Server thread/INFO]: No provider found for BiomeKeyProvider, but it is nullable
+[18:18:59] [Server thread/INFO]: Selected Bukkit Material Tag Provider as the provider for MaterialTagProvider
+[18:18:59] [Server thread/INFO]: Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[18:18:59] [Server thread/INFO]: Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[18:18:59] [Server thread/INFO]: Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[18:18:59] [Server thread/INFO]: Loaded 43880 items from items.json.
+[18:18:59] [Server thread/INFO]: Using locale en_US
+[18:18:59] [Server thread/INFO]: ServerListPingEvent: Spigot iterator API
+[18:19:00] [Server thread/WARN]: Loaded class {0} from {1} which is not a depend or softdepend of this plugin.
+[18:19:00] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[18:19:00] [Server thread/WARN]: Detected supported permissions plugin LuckPerms without Vault installed.
+[18:19:00] [Server thread/WARN]: Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
+[18:19:00] [Server thread/INFO]: Using superperms-based permissions.
+[18:19:00] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.2
+[18:19:00] [Server thread/WARN]: [PlaceholderAPI] Loaded class net.kyori.adventure.text.Component from packetevents v2.12.1 which is not a depend or softdepend of this plugin.
+[18:19:00] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[18:19:00] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.74-65815fc
+[18:19:00] [Server thread/INFO]: [GrimAC] Registering packets...
+[18:19:00] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
+[18:19:00] [Server thread/WARN]: [GrimAC] Loaded class net.kyori.adventure.text.Component from packetevents v2.12.1 which is not a depend or softdepend of this plugin.
+[18:19:00] [Server thread/WARN]: [GrimAC] Loaded class org.apiguardian.api.API from FlectonePulse v1.9.3 which is not a depend or softdepend of this plugin.
+[18:19:00] [Server thread/INFO]: [0;37;22mGrim Version: [0;36;1m2.3.74-65815fc[m
+[18:19:00] [Server thread/INFO]: [GrimAC] Registering singular bukkit event... (PistonEvent)
+[18:19:00] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: grim [2.3.74-65815fc]
+[18:19:00] [Server thread/INFO]: [Vanish] Enabling Vanish v0.1
+[18:19:00] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.7.0-FORK-b53
+[18:19:00] [Server thread/INFO]: [AuthMe] You are running an unofficial fork version of AuthMe!
+[18:19:01] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[18:19:01] [Server thread/INFO]: [AuthMe] Hooked into LuckPerms!
+[18:19:01] [Server thread/INFO]: [AuthMe] Hooked successfully into Essentials
+[18:19:01] [Server thread/INFO]: [AuthMe] Hooked successfully into PlaceholderAPI
+[18:19:01] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: authme [5.7.0-FORK]
+[18:19:01] [Server thread/INFO]: [AuthMe] Essentials spawn file not found: '/home/container/plugins/Essentials/spawn.yml'
+[18:19:01] [Server thread/INFO]: [AuthMe] 
+    ___         __  __    __  ___   
+   /   | __  __/ /_/ /_  /  |/  /__ 
+  / /| |/ / / / __/ __ \/ /|_/ / _ \
+ / ___ / /_/ / /_/ / / / /  / /  __/
+/_/  |_\__,_/\__/_/ /_/_/  /_/\___/ 
+                                    
+[18:19:01] [Server thread/INFO]: [AuthMe] AuthMeReReloaded is running on Spigot
+[18:19:01] [Server thread/INFO]: [AuthMe] AuthMeReReloaded is enabled successfully!
+[18:19:01] [Server thread/INFO]: [AuthMe] GitHub: https://github.com/HaHaWTH/AuthMeReReloaded/
+[18:19:01] [Server thread/INFO]: [AuthMe] Checking for updates...
+[18:19:01] [Server thread/INFO]: [packetevents] Enabling packetevents v2.12.1
+[18:19:01] [packetevents-update-check-thread/INFO]: [0;36;1m[packetevents] [0;37;1m[0;37;1mChecking for updates, please wait...[m
+[18:19:01] [Server thread/INFO]: [spark] Enabling spark v1.10.119
+[18:19:01] [Server thread/WARN]: [spark] Loaded class net.kyori.adventure.text.Component from packetevents v2.12.1 which is not a depend or softdepend of this plugin.
+[18:19:01] [packetevents-update-check-thread/INFO]: [0;36;1m[packetevents] [0;37;1m[0;33;1mFailed to check for updates. java.io.IOException: Server returned HTTP response code: 403 for URL: https://api.github.com/repos/retrooper/packetevents/releases/latest[m
+[18:19:01] [Server thread/INFO]: [spark] Using Bukkit scheduler for tick monitoring
+[18:19:01] [Server thread/INFO]: [spark] Starting background profiler...
+[18:19:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: spark [1.10.119]
+[18:19:02] [Server thread/INFO]: [spark] Registered PlaceholderAPI placeholders
+[18:19:02] [Server thread/INFO]: [InvSee++] Enabling InvSeePlusPlus v0.31.13-SNAPSHOT
+[18:19:02] [Server thread/INFO]: [InvSee++] Detected server software: CraftBukkit version 1.21.11
+[18:19:02] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.16+2355-f7fded2
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[18:19:02] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[18:19:02] [Server thread/INFO]: [WorldGuard] Loading region data...
+[18:19:02] [Server thread/ERROR]: [WorldGuard] Plugin WorldGuard v7.0.16+2355-f7fded2 has failed to register events for class com.sk89q.worldguard.bukkit.session.BukkitSessionManager because io/papermc/paper/threadedregions/scheduler/ScheduledTask does not exist.
+[18:19:02] [Server thread/ERROR]: [WorldGuard] Plugin WorldGuard v7.0.16+2355-f7fded2 has failed to register events for class com.sk89q.worldguard.bukkit.listener.PlayerMoveListener because io/papermc/paper/threadedregions/scheduler/ScheduledTask does not exist.
+[18:19:02] [Server thread/ERROR]: [WorldGuard] Plugin WorldGuard v7.0.16+2355-f7fded2 has failed to register events for class com.sk89q.worldguard.bukkit.listener.EventAbstractionListener because io/papermc/paper/threadedregions/scheduler/ScheduledTask does not exist.
+[18:19:02] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.17
+[18:19:02] [Server thread/INFO]: [voicechat] Initializing compatibility for version 1.21.11-R0.2
+[18:19:02] [Server thread/WARN]: [voicechat] Incompatible version 1.21.11-R0.2, trying to fall back to Spigot API compatibility mode
+[18:19:02] [Server thread/WARN]: [voicechat] Falling back to Spigot API compatibility mode, expect issues and lack of features
+[18:19:02] [Server thread/INFO]: [voicechat] Compatibility version 20
+[18:19:02] [Server thread/WARN]: [voicechat] Commodore command completion is not supported
+[18:19:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: voicechat [2.6.17]
+[18:19:02] [Server thread/INFO]: [voicechat] Successfully registered PlaceholderAPI expansion
+[18:19:02] [Server thread/INFO]: [CombatLog] Enabling CombatLog v1.0
+[18:19:02] [Server thread/INFO]: [ClearLag] Enabling ClearLag v1.7.7.1
+[18:19:02] [Server thread/INFO]: [ClearLag] ClearLag configuration reloaded.
+[18:19:02] [Server thread/INFO]: [ClearLag] Loaded 0 player preferences.
+[18:19:02] [Server thread/WARN]: [ClearLag] Luckperms detected! Running in advanced permission mode.
+[18:19:02] [Server thread/INFO]: [ClearLag] Dynamic View Distance enabled.
+[18:19:02] [Server thread/INFO]: [ClearLag] Explosion optimization enabled.
+[18:19:02] [Server thread/INFO]: [ClearLag] Auto-Clear is enabled and starts every 1800 seconds.
+[18:19:02] [Server thread/INFO]: [ClearLag] Mob AI Optimization is enabled.
+[18:19:02] [Server thread/INFO]: [ClearLag] Performance Warnings are enabled.
+[18:19:02] [Server thread/INFO]: [ClearLag] Mob Stacking is enabled.
+[18:19:02] [Server thread/INFO]: [ClearLag] Anti-Physics-Abuse is enabled.
+[18:19:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: clearlag [1.7.7.1]
+[18:19:02] [Server thread/INFO]: [ClearLag] PlaceholderAPI Expansion for ClearLag registered!
+[18:19:02] [Server thread/INFO]: [ClearLag] ClearLag has been successfully enabled!
+[18:19:02] [Server thread/INFO]: [FlectonePulse] Enabling FlectonePulse v1.9.3
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m ___       ___  __  ___  __        ___ [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m|__  |    |__  /  `  |  /  \ |\ | |__  [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m|    |___ |___ \__,  |  \__/ | \| |___ [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m __             __   ___ [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m|__) |  | |    /__` |__  [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m|    \__/ |___ .__/ |___[38;2;77;166;255m   /\[0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m                          /  \ v1.9.3[0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m__/\___  ____/\_____  ___/    \______ [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[38;2;77;166;255m       \/           \/  [0m[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] Loading library com.h2database:h2:2.4.240
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[+] Database connected: H2[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[+] Loaded integration: LuckPerms[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[+] Loaded integration: SkinsRestorer[0m
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[+] Loaded integration: SimpleVoice[0m
+[18:19:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: FlectonePulse [1.9.3]
+[18:19:02] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[+] Loaded integration: PlaceholderAPI[0m
+[18:19:03] [Server thread/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255mFlectonePulse v1.9.3 enabled[0m
+[18:19:03] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[18:19:03] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[18:19:03] [Server thread/INFO]: Done (5.059s)! For help, type "help"
+[18:19:03] [Craft Scheduler Thread - 3/INFO]: §6Fetching version information...
+[18:19:03] [Server thread/INFO]: [voicechat] Loading plugins
+[18:19:03] [Server thread/INFO]: [voicechat] Loaded 1 plugin(s)
+[18:19:03] [Server thread/INFO]: [voicechat] Initializing plugins
+[18:19:03] [Server thread/INFO]: [voicechat] Initialized 1 plugin(s)
+[18:19:03] [Server thread/INFO]: [voicechat] Registering events for 'FlectonePulse'
+[18:19:03] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[18:19:03] [VoiceChatServerThread/INFO]: [voicechat] Using server-ip as bind address: 0.0.0.0
+[18:19:03] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at 0.0.0.0:32515
+[18:19:03] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: statistic [2.0.2]
+[18:19:03] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: server [2.7.3]
+[18:19:03] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[18:19:03] [Server thread/INFO]: [0;32;1m3 placeholder hook(s) registered![m
+[18:19:03] [Craft Scheduler Thread - 0/INFO]: [[0;33;22mInstantRestock[m] [0;33;22mUnable to check for updates: Server returned HTTP response code: 403 for URL: https://api.github.com/repos/spartacus04/InstantRestock/releases/latest[m
+[18:19:03] [Craft Scheduler Thread - 1/WARN]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[33;1mFailed to get release info from api.github.com. 
+ If this message is repeated a lot, please see https://skinsrestorer.net/firewall[0;39m
+[18:19:03] [Craft Scheduler Thread - 7/INFO]: [AuthMe] You are running the latest version.
+[18:19:03] [Craft Scheduler Thread - 6/INFO]: [0;32;1m[ClearLag] You are running the latest version (1.7.7.1)[m
+[18:19:03] [User Authenticator #1/INFO]: UUID of player Mark_1123547 is adda7802-e1fe-3d0f-8052-37172019151f
+[18:19:03] [Craft Scheduler Thread - 5/INFO]: [0;36;1mNew GrimAC version found![0;37;22m Version [3m2.3.74-9b1aa1a[0;37;22m is available to be downloaded here: [4mhttps://modrinth.com/plugin/grimac[m
+[18:19:03] [Server thread/INFO]: Disconnecting Mark_1123547 (/37.212.58.202:1671): You are not whitelisted on this server!
+[18:19:03] [Server thread/INFO]: Mark_1123547 (/37.212.58.202:1671) lost connection: You are not whitelisted on this server!
+[18:19:03] [Craft Scheduler Thread - 3/WARN]: §6Unable to check your version! Self-built? Build information: §cid:'2.21.2' branch:'2.x' isDev:false§6.
+[18:19:04] [User Authenticator #2/INFO]: UUID of player pisinero is 4d711b9a-923d-373c-b710-427c28dd66b1
+[18:19:06] [Server thread/INFO]: pisinero[/95.25.160.251:9263] logged in with entity id 2 at ([world]80.91960373958966, 80.0, 56.891324776358985)
+[18:19:06] [Netty Epoll IO #1/WARN]: An error occurred while processing a packet from pisinero (state: PLAY, clientVersion: 1.21.11, serverVersion: 1.21.11, preVia: false)
+io.netty.handler.codec.DecoderException: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.ExceptionInInitializerError
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:101)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.flow.FlowControlHandler.dequeue(FlowControlHandler.java:201)
+	at io.netty.handler.flow.FlowControlHandler.channelRead(FlowControlHandler.java:163)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:794)
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:482)
+	at io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:317)
+	at io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:515)
+	at io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:460)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.ExceptionInInitializerError
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:77)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:85)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:43)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:91)
+	... 30 more
+Caused by: java.lang.ExceptionInInitializerError
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:302)
+	at ac.grim.grimac.utils.latency.LatencyUtils.handleNettySyncTransaction(LatencyUtils.java:77)
+	at ac.grim.grimac.player.GrimPlayer.addTransactionResponse(GrimPlayer.java:433)
+	at ac.grim.grimac.events.packets.PacketPingListener.onPacketReceive(PacketPingListener.java:53)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.PacketReceiveEvent.call(PacketReceiveEvent.java:52)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.EventManager.callEvent(EventManager.java:85)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.util.PacketEventsImplHelper.handleServerBoundPacket(PacketEventsImplHelper.java:101)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:68)
+	... 33 more
+Caused by: java.lang.IllegalStateException: You are using an unsupported server version! (1.21.11)
+	at ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler.<clinit>(BukkitItemResetHandler.java:115)
+	... 44 more
+[18:19:06] [Server thread/INFO]: pisinero lost connection: Disconnected
+[18:19:06] [Netty Epoll IO #1/INFO]: [0;36;1m[packetevents] [0;37;1m[0;33;1mDisconnected pisinero due to an invalid packet![m
+[18:19:06] [Server thread/INFO]: [voicechat] Disconnecting client pisinero
+[18:19:07] [Craft Scheduler Thread - 8/INFO]: [FlectonePulse] [38;2;77;166;255m(FlectonePulse) [0m[38;2;166;216;255m[+] Loaded translation: ru_ru.json[0m
+[18:19:14] [User Authenticator #3/INFO]: UUID of player Kketch is e4d479da-0c29-32fe-9eb3-706054601cf6
+[18:19:14] [Server thread/INFO]: Disconnecting Kketch (/78.159.98.221:14983): You are not whitelisted on this server!
+[18:19:14] [Server thread/INFO]: Kketch (/78.159.98.221:14983) lost connection: You are not whitelisted on this server!
+[18:19:24] [User Authenticator #4/INFO]: UUID of player evgeni_sup is bb7f252e-8ba2-3a91-87ca-cb1e873d0ae8
+[18:19:26] [Server thread/INFO]: evgeni_sup[/109.122.200.82:52728] logged in with entity id 20 at ([world]15.830584007258066, 70.0, -44.32304224155138)
+[18:19:26] [Craft Scheduler Thread - 0/INFO]: [AuthMe] evgeni_sup logged in 109.122.200.82
+[18:19:27] [Netty Epoll IO #2/WARN]: An error occurred while processing a packet from evgeni_sup (state: PLAY, clientVersion: 1.21.11, serverVersion: 1.21.11, preVia: false)
+io.netty.handler.codec.DecoderException: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:101)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.flow.FlowControlHandler.dequeue(FlowControlHandler.java:201)
+	at io.netty.handler.flow.FlowControlHandler.channelRead(FlowControlHandler.java:163)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:794)
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:482)
+	at io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:317)
+	at io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:515)
+	at io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:460)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:77)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:85)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:43)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:91)
+	... 30 more
+Caused by: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:312)
+	at ac.grim.grimac.utils.latency.LatencyUtils.handleNettySyncTransaction(LatencyUtils.java:77)
+	at ac.grim.grimac.player.GrimPlayer.addTransactionResponse(GrimPlayer.java:433)
+	at ac.grim.grimac.events.packets.PacketPingListener.onPacketReceive(PacketPingListener.java:53)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.PacketReceiveEvent.call(PacketReceiveEvent.java:52)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.EventManager.callEvent(EventManager.java:85)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.util.PacketEventsImplHelper.handleServerBoundPacket(PacketEventsImplHelper.java:101)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:68)
+	... 33 more
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: You are using an unsupported server version! (1.21.11) [in thread "Netty Epoll IO #1"]
+	at ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler.<clinit>(BukkitItemResetHandler.java:115)
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:302)
+	... 40 more
+[18:19:27] [Netty Epoll IO #2/INFO]: [0;36;1m[packetevents] [0;37;1m[0;33;1mDisconnected evgeni_sup due to an invalid packet![m
+[18:19:27] [Server thread/INFO]: evgeni_sup lost connection: Invalid packet
+[18:19:27] [Server thread/INFO]: [voicechat] Disconnecting client evgeni_sup
+[18:19:31] [User Authenticator #5/INFO]: UUID of player evgeni_sup is bb7f252e-8ba2-3a91-87ca-cb1e873d0ae8
+[18:19:33] [Server thread/INFO]: evgeni_sup[/109.122.200.82:40242] logged in with entity id 109 at ([world]15.830584007258066, 70.0, -44.32304224155138)
+[18:19:33] [Craft Scheduler Thread - 8/INFO]: [AuthMe] evgeni_sup logged in 109.122.200.82
+[18:19:33] [Netty Epoll IO #0/WARN]: An error occurred while processing a packet from evgeni_sup (state: PLAY, clientVersion: 1.21.11, serverVersion: 1.21.11, preVia: false)
+io.netty.handler.codec.DecoderException: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:101)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.flow.FlowControlHandler.dequeue(FlowControlHandler.java:201)
+	at io.netty.handler.flow.FlowControlHandler.channelRead(FlowControlHandler.java:163)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:794)
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:482)
+	at io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:317)
+	at io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:515)
+	at io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:460)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:77)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:85)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:43)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:91)
+	... 28 more
+Caused by: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:312)
+	at ac.grim.grimac.utils.latency.LatencyUtils.handleNettySyncTransaction(LatencyUtils.java:77)
+	at ac.grim.grimac.player.GrimPlayer.addTransactionResponse(GrimPlayer.java:433)
+	at ac.grim.grimac.events.packets.PacketPingListener.onPacketReceive(PacketPingListener.java:53)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.PacketReceiveEvent.call(PacketReceiveEvent.java:52)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.EventManager.callEvent(EventManager.java:85)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.util.PacketEventsImplHelper.handleServerBoundPacket(PacketEventsImplHelper.java:101)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:68)
+	... 31 more
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: You are using an unsupported server version! (1.21.11) [in thread "Netty Epoll IO #1"]
+	at ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler.<clinit>(BukkitItemResetHandler.java:115)
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:302)
+	at ac.grim.grimac.utils.latency.LatencyUtils.handleNettySyncTransaction(LatencyUtils.java:77)
+	at ac.grim.grimac.player.GrimPlayer.addTransactionResponse(GrimPlayer.java:433)
+	at ac.grim.grimac.events.packets.PacketPingListener.onPacketReceive(PacketPingListener.java:53)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.PacketReceiveEvent.call(PacketReceiveEvent.java:52)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.EventManager.callEvent(EventManager.java:85)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.util.PacketEventsImplHelper.handleServerBoundPacket(PacketEventsImplHelper.java:101)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:68)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:85)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:43)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:91)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.flow.FlowControlHandler.dequeue(FlowControlHandler.java:201)
+	at io.netty.handler.flow.FlowControlHandler.channelRead(FlowControlHandler.java:163)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	... 15 more
+[18:19:33] [Netty Epoll IO #0/INFO]: [0;36;1m[packetevents] [0;37;1m[0;33;1mDisconnected evgeni_sup due to an invalid packet![m
+[18:19:33] [Server thread/INFO]: evgeni_sup lost connection: Invalid packet
+[18:19:33] [Server thread/INFO]: [voicechat] Disconnecting client evgeni_sup
+[18:19:37] [User Authenticator #6/INFO]: UUID of player evgeni_sup is bb7f252e-8ba2-3a91-87ca-cb1e873d0ae8
+[18:19:39] [Server thread/INFO]: evgeni_sup[/109.122.200.82:62955] logged in with entity id 204 at ([world]15.830584007258066, 70.0, -44.32304224155138)
+[18:19:39] [Craft Scheduler Thread - 5/INFO]: [AuthMe] evgeni_sup logged in 109.122.200.82
+[18:19:40] [Netty Epoll IO #0/WARN]: An error occurred while processing a packet from evgeni_sup (state: PLAY, clientVersion: 1.21.11, serverVersion: 1.21.11, preVia: false)
+io.netty.handler.codec.DecoderException: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:101)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.flow.FlowControlHandler.dequeue(FlowControlHandler.java:201)
+	at io.netty.handler.flow.FlowControlHandler.channelRead(FlowControlHandler.java:163)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:318)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:346)
+	at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:333)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:455)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:356)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:293)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:354)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:794)
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:482)
+	at io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:317)
+	at io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:515)
+	at io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:460)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: ac.grim.grimac.shaded.com.github.retrooper.packetevents.exception.PacketProcessException: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:77)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:85)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.decode(PacketEventsDecoder.java:43)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:91)
+	... 30 more
+Caused by: java.lang.NoClassDefFoundError: Could not initialize class ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:312)
+	at ac.grim.grimac.utils.latency.LatencyUtils.handleNettySyncTransaction(LatencyUtils.java:77)
+	at ac.grim.grimac.player.GrimPlayer.addTransactionResponse(GrimPlayer.java:433)
+	at ac.grim.grimac.events.packets.PacketPingListener.onPacketReceive(PacketPingListener.java:53)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.PacketReceiveEvent.call(PacketReceiveEvent.java:52)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.event.EventManager.callEvent(EventManager.java:85)
+	at ac.grim.grimac.shaded.com.github.retrooper.packetevents.util.PacketEventsImplHelper.handleServerBoundPacket(PacketEventsImplHelper.java:101)
+	at ac.grim.grimac.shaded.io.github.retrooper.packetevents.injector.handlers.PacketEventsDecoder.read(PacketEventsDecoder.java:68)
+	... 33 more
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: You are using an unsupported server version! (1.21.11) [in thread "Netty Epoll IO #1"]
+	at ac.grim.grimac.platform.bukkit.manager.BukkitItemResetHandler.<clinit>(BukkitItemResetHandler.java:115)
+	at ac.grim.grimac.utils.lazy.SimpleLazyHolder.get(LazyHolder.java:56)
+	at ac.grim.grimac.platform.bukkit.GrimACBukkitLoaderPlugin.getItemResetHandler(GrimACBukkitLoaderPlugin.java:122)
+	at ac.grim.grimac.GrimAPI.getItemResetHandler(GrimAPI.java:110)
+	at ac.grim.grimac.events.packets.PacketEntityReplication.lambda$onPacketSend$13(PacketEntityReplication.java:302)
+	... 40 more
+[18:19:40] [Netty Epoll IO #0/INFO]: [0;36;1m[packetevents] [0;37;1m[0;33;1mDisconnected evgeni_sup due to an invalid packet![m
+[18:19:40] [Server thread/INFO]: evgeni_sup lost connection: Invalid packet
+[18:19:40] [Server thread/INFO]: [voicechat] Disconnecting client evgeni_sup
